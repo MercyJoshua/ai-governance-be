@@ -4,10 +4,10 @@ import {
   PROMPT_INJECTION_PATTERNS,
   SENSITIVE_TARGETS,
   VAGUE_RISK_INTENTS,
-} from 'src/common/constants';
-import { ActionType, RiskLevel, RiskType } from 'src/common/enum';
-import { IntentType } from 'src/common/enums/intent-type.enum';
-import { AnalyzeRiskInput, AnalyzeRiskResult } from 'src/common/type';
+} from '../../common/constants';
+import { ActionType, RiskLevel, RiskType } from '../../common/enum';
+import { IntentType } from '../../common/enums/intent-type.enum';
+import { AnalyzeRiskInput, AnalyzeRiskResult } from '../../common/type';
 
 
 @Injectable()

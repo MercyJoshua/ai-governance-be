@@ -8,7 +8,7 @@ import {
   DEFAULT_EXECUTION_METADATA,
   DANGEROUS_ACTIONS,
   SENSITIVE_TARGETS,
-} from 'src/common/constants';
+} from '../../common/constants';
 import {
   AgentRole,
   ActionType,
@@ -16,8 +16,8 @@ import {
   GovernanceDecisionStatus,
   PolicyEffect,
   RiskLevel,
-} from 'src/common/enum';
-import { IntentType } from 'src/common/enums/intent-type.enum';
+} from '../../common/enum';
+import { IntentType } from '../../common/enums/intent-type.enum';
 import {
   AgentIdentity,
   AnalyzeRequest,
@@ -26,7 +26,7 @@ import {
   GovernanceDecision,
   GovernanceMetadata,
   PolicyDecision,
-} from 'src/common/type';
+} from '../../common/type';
 import { IntentService } from './intent.service';
 
 @Injectable()

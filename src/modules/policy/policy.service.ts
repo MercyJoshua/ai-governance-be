@@ -5,15 +5,15 @@ import {
   ExecutionEnvironment,
   ExecutionPermission,
   PolicyEffect,
-} from 'src/common/enum';
-import { MALICIOUS_INTENT_REGEX } from 'src/common/constants';
-import { IntentType } from 'src/common/enums/intent-type.enum';
+} from '../../common/enum';
+import { MALICIOUS_INTENT_REGEX } from '../../common/constants';
+import { IntentType } from '../../common/enums/intent-type.enum';
 import {
   AgentIdentity,
   GovernanceAction,
   GovernanceMetadata,
   PolicyDecision,
-} from 'src/common/type';
+} from '../../common/type';
 
 @Injectable()
 export class PolicyService {

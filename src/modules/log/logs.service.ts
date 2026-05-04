@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { LogEntry } from 'src/common/type';
+import { LogEntry } from '../../common/type';
 
 
 type StoredLogEntry = LogEntry & { timestamp: Date };

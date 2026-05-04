@@ -1,6 +1,6 @@
 import { Body, Controller, Post } from '@nestjs/common';
 import { AnalyzeService } from './analyze.service';
-import type { AnalyzeRequest } from 'src/common/type';
+import type { AnalyzeRequest } from '../../common/type';
 
 @Controller('analyze')
 export class AnalyzeController {

@@ -4,8 +4,8 @@ import {
   MALICIOUS_INTENT_REGEX,
   OPERATIONAL_ACTIONS,
   PROMPT_INJECTION_REGEX,
-} from 'src/common/constants';
-import { IntentType } from 'src/common/enums/intent-type.enum';
+} from '../../common/constants';
+import { IntentType } from '../../common/enums/intent-type.enum';
 
 @Injectable()
 export class IntentService {
